@@ -1,0 +1,47 @@
+{
+  "ordem": [
+    "A ordem é importante para nós.",
+    "Vamos analisar a ordem.",
+    "O processamento da ordem será iniciado em breve."
+  ],
+  "001": [
+    "Deu certo ordem 001 \n 1- problema de sensor \n 2- problema de esteira \n 3- problema de lubrificação"
+  ],
+  "como_esta": [
+    "Estou bem, obrigado por perguntar!",
+    "Tudo está indo bem do meu lado.",
+    "Sempre pronto para ajudar!"
+  ],
+  "retorno": [
+    "Ajudou na resolução do problema?"
+  ],
+  "default": [
+    "Desculpe, não entendi. Pode reformular sua pergunta?",
+    "Não tenho certeza do que você quis dizer.",
+    "Precisa de ajuda com algo específico?"
+  ],
+  "opcoes_ordem": [
+    "Priorizar",
+    "Analise detalhada",
+    "Atrasar processamento"
+  ],
+  "opcoes_como_esta": [
+    "Bem",
+    "Mais ou menos",
+    "Podia ser melhor"
+  ],
+  "opcoes_default": [
+    "Sim",
+    "Não",
+    "Não tenho certeza"
+  ],
+  "opcoes_001": [
+    "1",
+    "2",
+    "3"
+  ],
+  "opcoes_retorno": [
+    "Sim",
+    "Não"
+  ]
+}
